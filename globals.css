@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Great+Vibes&display=swap');
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-navy text-white;font-family:Tajawal,sans-serif}
+@layer components{
+ .card{@apply bg-panel rounded-xl p-4 space-y-3 border-t-2 border-gold/60}
+ .in{@apply w-full rounded-lg bg-navy border border-white/20 p-2 focus:border-gold outline-none}
+ .btn{@apply rounded-lg bg-gold text-navy font-bold px-4 py-2 disabled:opacity-50}
+ .sig{font-family:'Great Vibes',cursive;background:linear-gradient(100deg,#8c6d1f,#f7e7a1,#b8912d);-webkit-background-clip:text;color:transparent;@apply text-3xl text-center py-4}
+}
